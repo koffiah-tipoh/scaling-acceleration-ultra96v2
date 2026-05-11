@@ -1,0 +1,3 @@
+relativeroot=/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels
+original_argv=--mode hls --package --config /home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/hls_config.cfg --work_dir scaling_kernels 
+

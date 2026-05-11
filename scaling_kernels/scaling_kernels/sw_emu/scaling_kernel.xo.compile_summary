@@ -1,0 +1,168 @@
+<ENTRY>
+{
+ "thisFile": "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/scaling_kernel.xo.compile_summary",
+ "connectId": "",
+ "serverToken": "",
+ "timestamp": "0"
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_CmdStep",
+ "dateTimestamp": "Wed Mar 25 14:11:25 2026",
+ "timestampMillis": "1774462285933",
+ "buildStep": {
+  "cmdId": "c7fe8708-8e7f-4293-99ea-f5128f31f15a",
+  "name": "v++",
+  "logFile": "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/scaling_kernel/scaling_kernel.steps.log",
+  "commandLine": "/opt/Xilinx/Vitis/2024.1/bin/unwrapped/lnx64.o/v++  --vivado.prop \"run.__KERNEL__.{STEPS.SYNTH_DESIGN.ARGS.MORE OPTIONS}={-directive sdx_optimization_effort_high}\" --advanced.misc \"report=type report_timing_summary name impl_report_timing_summary_route_design_summary steps {route_design} runs {impl_1} options {-max_paths 10}\" --advanced.misc \"report=type report_timing_summary name impl_report_timing_summary_post_route_phys_opt_design_summary steps {post_route_phys_opt_design} runs {impl_1} options {-max_paths 10}\" -c -k scaling_kernel --target sw_emu -g /home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/ScalingKernel.cpp --platform /home/koffiah/Resources/Boards/Ultra96v2/BSP/2024.1/vitis-platform/u96v2_sbc_base_2024_1-vitis-platform/export/u96v2_sbc_base_2024_1-vitis-platform/u96v2_sbc_base_2024_1-vitis-platform.xpfm --temp_dir /home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu -o /home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/scaling_kernel.xo ",
+  "args": [
+   "-c",
+   "-k",
+   "scaling_kernel",
+   "--target",
+   "sw_emu",
+   "-g",
+   "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/ScalingKernel.cpp",
+   "--platform",
+   "/home/koffiah/Resources/Boards/Ultra96v2/BSP/2024.1/vitis-platform/u96v2_sbc_base_2024_1-vitis-platform/export/u96v2_sbc_base_2024_1-vitis-platform/u96v2_sbc_base_2024_1-vitis-platform.xpfm",
+   "--temp_dir",
+   "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu",
+   "-o",
+   "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/scaling_kernel.xo"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar 25 14:11:25 2026",
+ "timestampMillis": "1774462285933",
+ "status": {
+  "cmdId": "c7fe8708-8e7f-4293-99ea-f5128f31f15a",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_FlowMetaData",
+ "dateTimestamp": "Wed Mar 25 14:11:26 2026",
+ "timestampMillis": "1774462286526",
+ "buildSummary": {
+  "hardwarePlatform": "u96v2_sbc_base_2024_1-vitis-platform.xpfm",
+  "hardwareDsa": "u96v2_sbc_base.xsa",
+  "platformDirectory": "/home/koffiah/Resources/Boards/Ultra96v2/BSP/2024.1/vitis-platform/u96v2_sbc_base_2024_1-vitis-platform/export/u96v2_sbc_base_2024_1-vitis-platform",
+  "runtime": "OpenCL",
+  "systemConfig": "Linux",
+  "flow": "BF_COMPILE",
+  "target": "TT_SW_EMU",
+  "kernels": [
+   {
+    "base": {
+     "type": "KERNEL",
+     "name": "scaling_kernel",
+     "file": "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/scaling_kernel.xo",
+     "reports": [],
+     "uuid": ""
+    },
+    "sources": [
+     "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/ScalingKernel.cpp"
+    ],
+    "psSources": [],
+    "cuNames": [],
+    "type": "HLS",
+    "frequency": 0,
+    "freqUnits": ""
+   }
+  ],
+  "toolVersion": "Vitis V++ Compiler Release 2024.1.1. SW Build 5090947 on 2024-06-13-16:43:38"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_SubCmdStep",
+ "dateTimestamp": "Wed Mar 25 14:11:26 2026",
+ "timestampMillis": "1774462286528",
+ "buildStep": {
+  "cmdId": "14e83793-716b-43de-b844-684dc17291dd",
+  "name": "vitis_hls",
+  "logFile": "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/scaling_kernel/scaling_kernel/vitis_hls.log",
+  "commandLine": "vitis_hls -f /home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/scaling_kernel/scaling_kernel/scaling_kernel.tcl -messageDb vitis_hls.pb",
+  "args": [
+   "vitis_hls",
+   "-f",
+   "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/scaling_kernel/scaling_kernel/scaling_kernel.tcl",
+   "-messageDb",
+   "vitis_hls.pb"
+  ],
+  "iniFiles": [],
+  "cwd": "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar 25 14:11:26 2026",
+ "timestampMillis": "1774462286529",
+ "status": {
+  "cmdId": "14e83793-716b-43de-b844-684dc17291dd",
+  "state": "CS_RUNNING"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar 25 14:11:36 2026",
+ "timestampMillis": "1774462296936",
+ "status": {
+  "cmdId": "14e83793-716b-43de-b844-684dc17291dd",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Status",
+ "dateTimestamp": "Wed Mar 25 14:11:36 2026",
+ "timestampMillis": "1774462296951",
+ "status": {
+  "cmdId": "c7fe8708-8e7f-4293-99ea-f5128f31f15a",
+  "state": "CS_PASSED"
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Wed Mar 25 14:11:36 2026",
+ "timestampMillis": "1774462296995",
+ "report": {
+  "path": "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/reports/scaling_kernel/v++_compile_scaling_kernel_guidance.html",
+  "name": "",
+  "fileType": "HTML",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>
+<ENTRY>
+{
+ "type": "ET_Report",
+ "dateTimestamp": "Wed Mar 25 14:11:36 2026",
+ "timestampMillis": "1774462296995",
+ "report": {
+  "path": "/home/koffiah/Workspace/FPGA/Vitis/Scaling_acceleration/scaling_kernels/scaling_kernels/sw_emu/v++_compile_scaling_kernel_guidance.pb3",
+  "name": "",
+  "fileType": "BINARY_PROTOBUF",
+  "reportType": "GLOBAL_RULECHECK_GUIDANCE",
+  "cmdId": ""
+ }
+}
+</ENTRY>

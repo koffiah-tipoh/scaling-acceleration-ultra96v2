@@ -1,0 +1,11 @@
+{
+  "name": "scaling_kernels",
+  "type": "HLS",
+  "configuration": {
+    "componentType": "HLS",
+    "configFiles": [
+      "hls_config.cfg"
+    ],
+    "work_dir": "scaling_kernels"
+  }
+}
